@@ -406,6 +406,10 @@
   <block id="273251dcc234403d19bf0e1b8a9c54c2" category="paragraph">Dieses Update beinhaltet mehrere Verbesserungen bei der Risikobewertung der Zielversion, den Berichtsdetails, der empfohlenen ONTAP Versionsauswahl und den Firmware-Empfehlungen.</block>
   <block id="e8f602fbb5275e969de02c4ff90239cc" category="list-text">Die UHC-Bewertung bewertet nun ONTAP-Risiken anhand der Zielversion.</block>
   <block id="3c352be1f1f9a774d8de0a66650f2a00" category="list-text">Die Berichte enthalten jetzt CVE-IDs, CVSS-Bewertungen und empfohlene Versionen zur Fehlerbehebung.</block>
-  <block id="fe6994d091ee557d1bc609b9f347f0e5" category="list-text">UHC unterstützt jetzt die automatische Auswahl der ONTAP Version mithilfe des<block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block>Parameters oder in der<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block>Datei.</block>
   <block id="5ffdabc76a252a34c19dc9bbdcd1ff5b" category="list-text">Die Berichte enthalten nun auch empfohlene Firmware-Versionen.</block>
+  <block id="6b3529a2a10bfee089b3f638467b7e2b" category="section-title">28. Oktober 2026</block>
+  <block id="325e52854858e04755ae213c8d115dea" category="paragraph">Dieses Update bietet die Möglichkeit, automatisch die neueste ONTAP Patch-Version auszuwählen und die unterstützten ONTAP HotFix Upgrade-Versionen im Bericht aufzulisten.</block>
+  <block id="428497b30d56e595e7b8a586873571fc" category="list-text">Bietet die Möglichkeit, die neueste ONTAP Patch-Version mithilfe von<block ref="e32d3e545f4ee67e40af7936e4051a3e" prefix=" " category="inline-code"></block> oder über die<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> Datei automatisch auszuwählen.</block>
+  <block id="56d532fa14adf0150f0553c398ba85a1" category="list-text">Die unterstützten ONTAP HotFix Upgrade Versionen sind jetzt im Bericht aufgeführt.</block>
+  <block id="b8c3d27a6b7a61bca4f7cf2ed9d3bdcd" category="list-text">UHC unterstützt jetzt die automatische Auswahl der empfohlenen ONTAP Version mithilfe des<block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block> Parameters oder in der<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> Datei.</block>
 </blocks>
