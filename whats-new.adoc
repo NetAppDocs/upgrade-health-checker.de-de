@@ -17,6 +17,17 @@ Erfahren Sie mehr über die Neuerungen im Upgrade Health Checker (UHC). Weitere 
 
 
 
+[[19-november-2026]]
+== 19. November 2026
+
+Dieses Update erweitert den HTML-Bericht um CVE-Details und bietet erhebliche Performance Verbesserungen.
+
+* Der HTML-Bericht zeigt nun die empfohlene Version und den Schweregrad für jede CVE an.
+* Performance Verbesserungen reduzieren den Speicher-, Storage- und Laufzeitbedarf von UHC deutlich.
+
+
+
+
 [[28-october-2026]]
 == 28. Oktober 2026
 
